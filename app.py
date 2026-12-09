@@ -10,7 +10,7 @@ st.set_page_config(
 )
 
 st.title(
-    "HelpDesk AI - Examen - Madelin Borjas - UTH - Computación en la nube"
+    "Enrutador de Tickets - Examen - Madelin Borjas - UTH - Computación en la nube"
 )
 
 
