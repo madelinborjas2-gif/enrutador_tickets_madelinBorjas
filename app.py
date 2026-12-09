@@ -86,7 +86,7 @@ ticket_input = st.text_area(
     "Ticket o consulta del cliente",
     height=140,
     placeholder=(
-        "Escribe o pega aquí aquí el ticket para clasificarlo y generar una"
+        "Escribe o pega aquí el ticket para clasificarlo y generar una"
         " respuesta..."
     ),
 )
@@ -105,3 +105,7 @@ if st.button("Clasificar Ticket"):
     st.success(f"Categoría: {categoria_pred} ({confianza:.2f}% de confianza)")
     st.write("**Respuesta sugerida:**")
     st.code(respuesta_sugerida(categoria_pred), language="text")
+
+    st.write("**Desglose de probabilidades por categoría:**")
+    for i, prob in enumerate(probs):
+      st.write(f"- {id_to_label[str(i)]}: {float(prob) * 100:.2f}%")
